@@ -1,0 +1,37 @@
+# Tasks - Vishnu Vardhan Pingali Portfolio
+
+- [x] Project Setup and Configurations
+  - [x] Create `package.json`
+  - [x] Create `tailwind.config.js`
+  - [x] Create `postcss.config.js`
+  - [x] Create `jsconfig.json`
+- [x] Global Styles and Page Shell
+  - [x] Create `src/app/globals.css`
+  - [x] Create `src/app/layout.js`
+  - [x] Create main layout assembly in `src/app/page.js`
+- [x] Base Layout Components
+  - [x] Create `src/components/Navbar.js`
+  - [x] Create `src/components/Footer.js`
+- [x] Content Components
+  - [x] Create `src/components/Hero.js` with neural grid canvas
+  - [x] Create `src/components/Stats.js` with impact cards
+  - [x] Create `src/components/Expertise.js` with card grids
+  - [x] Create `src/components/Skills.js` with interactive filters
+  - [x] Create `src/components/Experience.js` vertical timeline
+  - [x] Create `src/components/Projects.js` workspace projects list
+  - [x] Create `src/components/Publications.js` publication listings
+  - [x] Create `src/components/Contact.js` custom validator form
+- [x] Light Theme Refactor (Viktoriia Koshyl Style)
+  - [x] Modify `src/app/globals.css` to light-mode background and grid configurations
+  - [x] Modify `src/app/layout.js` to zinc/light-mode font defaults
+  - [x] Modify `src/components/Navbar.js` to light-mode glass bar
+  - [x] Modify `src/components/Hero.js` to light-mode layout & light-mode SVG lines
+  - [x] Modify `src/components/Stats.js` to light-mode white cards
+  - [x] Modify `src/components/Expertise.js` to light-mode expertise grid
+  - [x] Modify `src/components/Skills.js` to light-mode filters and pills
+  - [x] Modify `src/components/Experience.js` to light-mode timeline
+  - [x] Modify `src/components/Projects.js` to light-mode project cards
+  - [x] Modify `src/components/Publications.js` to light-mode academic panels
+  - [x] Modify `src/components/Contact.js` to light-mode inputs and contact cards
+  - [x] Modify `src/components/Footer.js` to light-mode footers
+
